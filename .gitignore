@@ -1,0 +1,22 @@
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# 密钥与环境变量
+backend/.env
+*.env.local
+
+# 运行时数据
+backend/uploads/
+backend/data/
+*.log
+
+# 编辑器与个人记录
+.vscode/
+.workbuddy/
+.DS_Store
